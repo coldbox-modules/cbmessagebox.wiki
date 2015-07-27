@@ -56,7 +56,7 @@ Once you have set you need to render messages.  You have two choices for this:
 #getModel( "messagebox@cbmessagebox" ).renderMessage( "info", "This is an info from message land!" )#
 ```
 
-> **Important*&*: Please note that the MessageBox module leverages the FlashRAM and all messages are cleared for you automatically after rendering.  You can delay that if you use the `clearMessage=false` argument.
+> **Important**: Please note that the MessageBox module leverages the FlashRAM and all messages are cleared for you automatically after rendering.  You can delay that if you use the `clearMessage=false` argument.
 
 
 ## MessageBox Custom Templates
