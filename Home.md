@@ -146,3 +146,5 @@ messagebox = {
 	styleOverride 	= true
 };
 ```
+
+> **Important** : Please note that the `MessageBox` model has getters/setters for all of its properties so you can manipulate its instance data.
