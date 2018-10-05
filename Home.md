@@ -1,25 +1,54 @@
 # Overview
 
-The MessageBox module is a very small but super useful UI module that allows you to create informative HTML messageboxes by leveraging ColdBox's Flash RAM to save messages across relocations.
+The MessageBox module is a very small but super useful UI module that allows you to create informative HTML message boxes by leveraging ColdBox's Flash RAM to save messages across relocations.
 
-Some convenience methods are:
+## Message Types
+
+The supported message types are
+
+* `info`
+* `warn`
+* `error`
+* `success`
+* `dark`
+* `light`
+
+<img src="https://raw.githubusercontent.com/coldbox-modules/cbmessagebox/development/test-harness/messageboxes.png">
+
+## Usage Methods
+
+You can find all the methods in our API Docs: <a href="https://apidocs.ortussolutions.com/#/coldbox-modules/cbmessagebox/">https://apidocs.ortussolutions.com/#/coldbox-modules/cbmessagebox/</a>
+
+Methods for setting messages:
 
 * `info()` : To render info message directly
 * `warning()` : To render a warning message
 * `error()` : To render an error message
+* `success()` : To render a success message
+* `dark()` : To render a dark background message
+* `light()` : To render a light background message
+* `setMessage( type, message, messageArray )` : Set a message according to passed type
+
+Methods for manipulating messages:
+
 * `append()` : To append messages
 * `appendArray()` : To append array of messages
 * `prependArray()` : To prepend array of messages
-* `setMessage( type, message, messageArray )` : Set a message according to passed type
 * `getMessage()` : To get the messages to be outputed
 * `clearMessage()` : To clear the current message
 * `isEmptyMessage()` : Verify if you have any messages
+
+Metadata addition to messages:
+
 * `addData()` : Add name-value pairs of metadata to the flash structure as metadata for messages
 * `putData( struct )` : Incorporate a struct of metadata to the flash structure
 * `getData()` : Get the metadata structure
 * `getDataJSON()` : To get the metadata as JSON
+
+Rendering methods:
+
 * `renderit()` : To render the messagebox
-* `renderMessage()` : To render an a-la-carte messagebox
+* `renderMessage( type, message )` : To render an a-la-carte messagebox
 
 ## Installation Instructions
 
